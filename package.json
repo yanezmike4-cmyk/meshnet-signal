@@ -1,0 +1,13 @@
+{
+  "name": "meshnet-signal",
+  "version": "1.0.0",
+  "description": "Minimal blind signaling server for MeshNet WebRTC handshakes",
+  "main": "signal.js",
+  "scripts": {
+    "start": "node signal.js",
+    "dev": "node --watch signal.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
